@@ -1,0 +1,26 @@
+# strings And their oprations 
+#my_string = "Helloo this is DYPIEMR "
+
+#print(my_string[0])
+#print(my_string[1])
+#print(my_string[0:3])
+#print(my_string(len(my_string)[::-1])a
+
+#my_list = ["apple", "banan","mango"]
+#print(my_list[0])
+#print(my_list[-1])
+#print(my_list.pop())
+
+#dictionary
+
+my_dict={
+    "name": "rohan",
+    "age":25,
+    "gender":"male"
+    }
+for ikey in my_dict.keys():
+    print(ikey)
+for ikey in my_dict.values():
+    print(ikey)
+for ikey in my_dict.items():
+    print(ikey)
