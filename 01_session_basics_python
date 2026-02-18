@@ -12,8 +12,8 @@
 #print(my_list.pop())
 
 #dictionary
-
-my_dict={
+#
+'''my_dict={
     "name": "rohan",
     "age":25,
     "gender":"male"
@@ -23,4 +23,20 @@ for ikey in my_dict.keys():
 for ikey in my_dict.values():
     print(ikey)
 for ikey in my_dict.items():
-    print(ikey)
+    print(ikey)'''
+
+
+
+my_string="HELLO,THIS IS CHEMICAL STUDENTS"
+
+count=my_string.count('l')
+print(count)
+
+from collections import Counter
+count = Counter(my_string)
+print(count['L'])
+
+count=0
+for ichar in my_string:
+    if ichar == 'L':
+        count+= 1
