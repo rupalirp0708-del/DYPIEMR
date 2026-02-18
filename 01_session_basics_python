@@ -32,6 +32,8 @@ my_string="HELLO,THIS IS CHEMICAL STUDENTS"
 count=my_string.count('l')
 print(count)
 
+my_string.
+
 from collections import Counter
 count = Counter(my_string)
 print(count['L'])
